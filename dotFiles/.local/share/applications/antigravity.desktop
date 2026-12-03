@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Antigravity
+Exec=env CHROME_DESKTOP=antigravity.desktop HTTP_PROXY=http://127.0.0.1:7890 HTTPS_PROXY=http://127.0.0.1:7890 ALL_PROXY=http://127.0.0.1:7890 http_proxy=http://127.0.0.1:7890 https_proxy=http://127.0.0.1:7890 all_proxy=http://127.0.0.1:7890 NO_PROXY=localhost,127.0.0.1,::1,[::1],192.168.0.0/16 no_proxy=localhost,127.0.0.1,::1,[::1],192.168.0.0/16 NODE_USE_ENV_PROXY=1 /home/tioeare/tools/Antigravity/antigravity --proxy-server=http://127.0.0.1:7890 "--proxy-bypass-list=localhost;127.0.0.1;[::1];192.168.0.0/16" %u
+Icon=/home/tioeare/.local/share/icons/hicolor/512x512/apps/antigravity.png
+Terminal=false
+Categories=Development;
+MimeType=x-scheme-handler/antigravity;
+StartupWMClass=Antigravity

@@ -20,8 +20,4 @@ git config --global --unset http.proxy
 git config --global --unset https.proxy
 
 # for repo needs access token
-# brew install --cask git-credential-manager
-# git config --local credential.useHttpPath true
-
-# global plaintext storage
-# git config --global credential.helper store
+# git -c credential.helper= clone 'https://<用户名>:<新令牌>@git.ustc.edu.cn/TioeAre/xxx.git'
